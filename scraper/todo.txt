@@ -1,0 +1,10 @@
+DONE - 1. Properly send page requests to get card lists
+2. feed said HTML responses -> Cheerio
+3. Cheerio parse page response to remove everything outside of the 'entry-content single-page' CSS Identifiers. Within this will be all the actual card list data.
+4. extract and difffernetiate white cards from black cards. (Both of these lists are placed below a h2.wp-block-heading, with black cards first and then white cards.)
+in addition to using that identifier, the text within those H2 elements contains the type of card, so we can for sure use that to aid in parsing too.
+5. Once parsed and seperated, take text content from the ordered lists of white cards and black cards and save to JSON file.
+6. Repeat for each card pack to individual JSON files. We can do this by just changing the URL or making these start by scraping the list of cards lists for CAH
+(https://editioncards.com/cards-against-humanity-expansions-and-packs-list/). Once we have em in idnvidua JSON fiels tho, just name the file after the url path.
+7. Also, for ease of access, i wanna add a "specialty/add later" section in each JSON file, to input the black cards with 2 or more blanks. I want to eventualy add these
+but naturally will be a tad difficult. For now lets just implement parsing them into their own little sections.
