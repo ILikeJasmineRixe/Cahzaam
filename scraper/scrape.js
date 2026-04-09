@@ -5,6 +5,9 @@ const axios = require('axios');
 const fs = require('fs');
 const cheerio = require('cheerio');
 
+const URL = "https://editioncards.com/dad-pack-cards-against-humanity-card-list/";
+const packName = "dadPack";
+
 /*
 axios.get('https://editioncards.com/cards-against-humanity-card-list')
     .then(response => {
@@ -18,7 +21,7 @@ axios.get('https://editioncards.com/cards-against-humanity-card-list')
 });
 */
 (async () => {
-    const res = await axios.get('https://editioncards.com/cards-against-humanity-card-list')
+    const res = await axios.get(URL);
     let $ = cheerio.load(res.data);
     let containerDiv = $('div.entry-content.single-page');
     
@@ -38,8 +41,15 @@ axios.get('https://editioncards.com/cards-against-humanity-card-list')
     let whiteCards = JSON.stringify(lists[0], null, 2);
     let blackCards = JSON.stringify(lists[1], null, 2);
 
+    await fs.mkdir(`scraper/results/${packName}`, (error) => {
+      if (error) {
+        console.log(error);
+      } else {
+        console.log(`${packName} created successfully !!`);
+      }
+    });
 
-    fs.writeFileSync('scraper/results/BASE/whiteCards.json', blackCards, 'utf-8');
-    fs.writeFileSync('scraper/results/BASE/blackCards.json', whiteCards, 'utf-8');
+    fs.writeFileSync(`scraper/results/${packName}/whiteCards.json`, blackCards, 'utf-8');
+    fs.writeFileSync(`scraper/results/${packName}/blackCards.json`, whiteCards, 'utf-8');
     // fs.writeFileSync('scraper/results/cardListEntryContent.html', mainDivFullOfCardsListed, 'utf-8');
 })();

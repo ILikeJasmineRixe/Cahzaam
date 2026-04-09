@@ -11,23 +11,4 @@ but naturally will be a tad difficult. For now lets just implement parsing them 
 
 Pack Links:
 
-✅ 1. Base Pack: [https://editioncards.com/cards-against-humanity-card-list/]
-2. Saves America Pack: [https://editioncards.com/saves-america-pack-cards-against-humanity-card-list/]
-3. Ass Pack: [https://editioncards.com/ass-pack-cards-against-humanity-card-list/]
-4. Weed Pack: [https://editioncards.com/weed-pack-cards-against-humanity-card-list/]
-5. Period Pack: [https://editioncards.com/period-pack-cards-against-humanity-card-list/]
-6. Science Pack: [https://editioncards.com/the-science-pack-cards-against-humanity-card-list/]
-7. Science Pack 2: [https://editioncards.com/science-pack-2-cards-against-humanity-card-list/]
-8. Culture wars pack: [https://editioncards.com/culture-wars-pack-cards-against-humanity-card-list/]
-9. 2000s Nostalgia Pack: [https://editioncards.com/2000s-nostalgia-pack-cards-against-humanity-card-list/]
-10. 90s Nostalgia Pack: [https://editioncards.com/2000s-nostalgia-pack-cards-against-humanity-card-list/]
-11. The Scary Pack: [https://editioncards.com/the-scary-pack-cards-against-humanity-card-list/]
-12. Climate Catastrophe Pack: [https://editioncards.com/climate-catastrophe-pack-cards-against-humanity-card-list/]
-13. Fantasy Pack: [https://editioncards.com/fantasy-pack-cards-against-humanity-card-list/]
-14. Sci-Fi Pack: [https://editioncards.com/sci-fi-pack-cards-against-humanity-card-list/]
-15. World Wide Web Pack: [https://editioncards.com/world-wide-web-pack-cards-against-humanity-card-list/]
-16. Geek Pack: [https://editioncards.com/geek-pack-cards-against-humanity-card-list/]
 17. A.I. Pack: [https://editioncards.com/a-i-pack-cards-against-humanity-card-list/]
-18. Human Pack: [https://editioncards.com/the-human-pack-cards-against-humanity-card-list/]
-19. Pride Back: [https://editioncards.com/pride-pack-cards-against-humanity-card-list/]
-20. Dad pack: [https://editioncards.com/dad-pack-cards-against-humanity-card-list/]
