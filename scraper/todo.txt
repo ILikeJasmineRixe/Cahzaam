@@ -11,7 +11,7 @@ but naturally will be a tad difficult. For now lets just implement parsing them 
 
 Pack Links:
 
-1. Base Pack: [https://editioncards.com/cards-against-humanity-card-list/]
+✅ 1. Base Pack: [https://editioncards.com/cards-against-humanity-card-list/]
 2. Saves America Pack: [https://editioncards.com/saves-america-pack-cards-against-humanity-card-list/]
 3. Ass Pack: [https://editioncards.com/ass-pack-cards-against-humanity-card-list/]
 4. Weed Pack: [https://editioncards.com/weed-pack-cards-against-humanity-card-list/]
